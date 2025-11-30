@@ -1,0 +1,17 @@
+{
+  "name": "postgres-migration-tool",
+  "version": "1.0.0",
+  "description": "Interactive database migration tool for PostgreSQL",
+  "main": "migrate.js",
+  "type": "module",
+  "scripts": {
+    "migrate": "node migrate.js"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "dotenv": "^17.2.3",
+    "inquirer": "^9.2.12",
+    "ora": "^8.0.1",
+    "pg": "^8.11.3"
+  }
+}
